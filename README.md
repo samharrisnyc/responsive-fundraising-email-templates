@@ -57,18 +57,22 @@ This project still demonstrates personalization planning, donor receipt fields, 
 
 Suggested screenshot filenames:
 
-- `assets/screenshots/nonprofit-donation-appeal-desktop.png`
-- `assets/screenshots/nonprofit-donation-appeal-mobile.png`
-- `assets/screenshots/multilingual-update-desktop.png`
-- `assets/screenshots/multilingual-update-mobile.png`
-- `assets/screenshots/donor-receipt-desktop.png`
-- `assets/screenshots/donor-receipt-mobile.png`
+- `assets/screenshots/homepage-desktop.png`
+- `assets/screenshots/homepage-mobile.png`
+- `assets/screenshots/donation-email-desktop.png`
+- `assets/screenshots/donation-email-mobile.png`
+- `assets/screenshots/multilingual-email-desktop.png`
+- `assets/screenshots/multilingual-email-mobile.png`
+- `assets/screenshots/receipt-email-desktop.png`
+- `assets/screenshots/receipt-email-mobile.png`
 
 When screenshots are available, add them here:
 
 ```md
-![Nonprofit donation appeal desktop](assets/screenshots/nonprofit-donation-appeal-desktop.png)
-![Nonprofit donation appeal mobile](assets/screenshots/nonprofit-donation-appeal-mobile.png)
+![Homepage desktop](assets/screenshots/homepage-desktop.png)
+![Donation email desktop](assets/screenshots/donation-email-desktop.png)
+![Multilingual email desktop](assets/screenshots/multilingual-email-desktop.png)
+![Receipt email desktop](assets/screenshots/receipt-email-desktop.png)
 ```
 
 ## QA Checklist
