@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Wikipedia-style Donation Appeal</title>
+
+  <style>
+    @media only screen and (max-width: 620px) {
+      .container { width: 100% !important; }
+      .mobile-padding { padding-left: 20px !important; padding-right: 20px !important; }
+      .stack { display: block !important; width: 100% !important; }
+      .cta { display: block !important; width: 100% !important; box-sizing: border-box !important; }
+      .amount-button { display: block !important; width: 100% !important; margin-bottom: 8px !important; }
+      .headline { font-size: 26px !important; line-height: 32px !important; }
+    }
+  </style>
+
+</head>
+<body style="margin:0; padding:0; background-color:#f8f9fa; font-family:Arial, Helvetica, sans-serif; color:#202122;">
+  <!-- Hidden preheader for inbox preview text. -->
+  <div style="display:none; max-height:0; overflow:hidden; opacity:0; color:transparent; line-height:1px; font-size:1px;">
+    {{first_name}}, your support helps keep knowledge free and accessible.
+  </div>
+  <center style="width:100%; background-color:#f8f9fa;">
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+      <tr>
+        <td align="center" style="padding:24px 12px;">
+          <table role="presentation" class="container" width="600" cellspacing="0" cellpadding="0" border="0" style="width:600px; max-width:600px; background:#ffffff; border:1px solid #d8d8d8;">
+            <tr>
+              <td class="mobile-padding" style="padding:24px 32px 12px 32px; border-bottom:1px solid #eaecf0;">
+                <p style="margin:0; font-size:14px; color:#54595d;">Wikimedia Foundation</p>
+                <h1 class="headline" style="margin:10px 0 0 0; font-size:32px; line-height:38px; font-weight:700; color:#000000;">{{first_name}}, free knowledge depends on people like you.</h1>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="mobile-padding" style="padding:28px 32px 10px 32px;">
+                <p style="margin:0 0 16px 0; font-size:17px; line-height:26px;">
+                  Wikipedia is visited by millions of people every day, but it is supported by donations from a small percentage of readers.
+                </p>
+                <p style="margin:0 0 16px 0; font-size:17px; line-height:26px;">
+                  If Wikipedia has helped you learn, check a fact, or understand the world a little better, please consider making a donation today.
+                </p>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="mobile-padding" style="padding:10px 32px 20px 32px;">
+                <!-- Donation amount buttons are separated for easier ESP link tracking. -->
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+                  <tr>
+                    <td class="stack" width="33.33%" style="padding:4px;">
+                      <a class="amount-button" href="https://example.org/donate?amount=5" style="display:block; text-align:center; border:2px solid #36c; color:#36c; text-decoration:none; padding:12px 8px; font-size:16px; font-weight:bold;">$5</a>
+                    </td>
+                    <td class="stack" width="33.33%" style="padding:4px;">
+                      <a class="amount-button" href="https://example.org/donate?amount=15" style="display:block; text-align:center; border:2px solid #36c; color:#36c; text-decoration:none; padding:12px 8px; font-size:16px; font-weight:bold;">$15</a>
+                    </td>
+                    <td class="stack" width="33.33%" style="padding:4px;">
+                      <a class="amount-button" href="https://example.org/donate?amount=25" style="display:block; text-align:center; border:2px solid #36c; color:#36c; text-decoration:none; padding:12px 8px; font-size:16px; font-weight:bold;">$25</a>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr>
+              <td align="center" class="mobile-padding" style="padding:4px 32px 28px 32px;">
+                <a class="cta" href="https://example.org/donate" style="display:inline-block; background:#36c; color:#ffffff; text-decoration:none; font-size:18px; font-weight:bold; padding:15px 28px; border-radius:3px;">Donate to keep knowledge free</a>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="mobile-padding" style="padding:0 32px 28px 32px;">
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="background:#f8f9fa; border-left:4px solid #36c;">
+                  <tr>
+                    <td style="padding:18px;">
+                      <p style="margin:0; font-size:15px; line-height:23px; color:#202122;">
+                        <strong>Why this matters:</strong> Your support helps keep Wikipedia independent, ad-free, and available to anyone with an internet connection.
+                      </p>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="mobile-padding" style="padding:20px 32px; border-top:1px solid #eaecf0; font-size:12px; line-height:18px; color:#54595d;">
+                <p style="margin:0 0 8px 0;">You are receiving this because you previously supported or interacted with a Wikimedia fundraising campaign.</p>
+                <p style="margin:0;"><a href="https://example.org/preferences" style="color:#36c;">Manage email preferences</a> | <a href="https://example.org/unsubscribe" style="color:#36c;">Unsubscribe</a></p>
+              </td>
+            </tr>
+          </table>
+
+          <p style="margin:16px 0 0 0; font-size:12px; line-height:18px; color:#72777d;">Portfolio sample only. Not affiliated with or sent by the Wikimedia Foundation.</p>
+        </td>
+      </tr>
+    </table>
+  </center>
+</body>
+</html>

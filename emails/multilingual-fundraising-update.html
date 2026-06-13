@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Multilingual Fundraising Update</title>
+
+  <style>
+    @media only screen and (max-width: 620px) {
+      .container { width: 100% !important; }
+      .mobile-padding { padding-left: 20px !important; padding-right: 20px !important; }
+      .stack { display: block !important; width: 100% !important; }
+      .cta { display: block !important; width: 100% !important; box-sizing: border-box !important; }
+      .amount-button { display: block !important; width: 100% !important; margin-bottom: 8px !important; }
+      .headline { font-size: 26px !important; line-height: 32px !important; }
+    }
+  </style>
+
+</head>
+<body style="margin:0; padding:0; background:#f8f9fa; font-family:Arial, Helvetica, sans-serif; color:#202122;">
+  <!-- Hidden preheader for inbox preview text. -->
+  <div style="display:none; max-height:0; overflow:hidden; opacity:0; color:transparent; line-height:1px; font-size:1px;">
+    {{first_name}}, see how {{campaign_name}} is reaching readers across languages.
+  </div>
+  <center style="width:100%; background:#f8f9fa;">
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+      <tr>
+        <td align="center" style="padding:24px 12px;">
+          <table role="presentation" class="container" width="600" cellspacing="0" cellpadding="0" border="0" style="width:600px; max-width:600px; background:#ffffff; border:1px solid #d8d8d8;">
+            <tr>
+              <td class="mobile-padding" style="padding:26px 32px 18px 32px;">
+                <p style="margin:0 0 8px 0; font-size:14px; color:#54595d;">Campaign update: {{campaign_name}}</p>
+                <h1 class="headline" style="margin:0; font-size:30px; line-height:36px; color:#000000;">One mission, many languages.</h1>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="mobile-padding" style="padding:0 32px 20px 32px;">
+                <p style="margin:0 0 16px 0; font-size:17px; line-height:26px;">
+                  Hi {{first_name}}, this month’s campaign reached readers across regions, languages, and devices. Below are localized message blocks prepared for donor audiences.
+                </p>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="mobile-padding" style="padding:0 32px 24px 32px;">
+                <!-- Localized message blocks can be swapped by locale in an ESP. -->
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="border-collapse:collapse;">
+                  <tr>
+                    <td style="padding:18px; border:1px solid #eaecf0;">
+                      <p style="margin:0 0 6px 0; font-size:13px; color:#54595d; text-transform:uppercase; letter-spacing:.04em;">English</p>
+                      <p style="margin:0; font-size:16px; line-height:24px;">Thank you for helping keep knowledge free for everyone.</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td style="padding:18px; border-left:1px solid #eaecf0; border-right:1px solid #eaecf0; border-bottom:1px solid #eaecf0;">
+                      <p style="margin:0 0 6px 0; font-size:13px; color:#54595d; text-transform:uppercase; letter-spacing:.04em;">Spanish</p>
+                      <p style="margin:0; font-size:16px; line-height:24px;">Gracias por ayudar a mantener el conocimiento libre para todos.</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td style="padding:18px; border-left:1px solid #eaecf0; border-right:1px solid #eaecf0; border-bottom:1px solid #eaecf0;">
+                      <p style="margin:0 0 6px 0; font-size:13px; color:#54595d; text-transform:uppercase; letter-spacing:.04em;">French</p>
+                      <p style="margin:0; font-size:16px; line-height:24px;">Merci de nous aider à garder la connaissance libre pour tous.</p>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="mobile-padding" style="padding:0 32px 24px 32px;">
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="background:#f8f9fa;">
+                  <tr>
+                    <td class="stack" style="padding:18px; width:50%; vertical-align:top;">
+                      <p style="margin:0 0 6px 0; font-size:13px; color:#54595d;">Audience segment</p>
+                      <p style="margin:0; font-size:17px; line-height:24px;"><strong>{{donor_segment}}</strong></p>
+                    </td>
+                    <td class="stack" style="padding:18px; width:50%; vertical-align:top;">
+                      <p style="margin:0 0 6px 0; font-size:13px; color:#54595d;">Campaign goal</p>
+                      <p style="margin:0; font-size:17px; line-height:24px;"><strong>{{campaign_goal}}</strong></p>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr>
+              <td align="center" class="mobile-padding" style="padding:0 32px 30px 32px;">
+                <a class="cta" href="https://example.org/update" style="display:inline-block; background:#36c; color:#ffffff; text-decoration:none; font-size:17px; font-weight:bold; padding:14px 24px; border-radius:3px;">View campaign update</a>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="mobile-padding" style="padding:20px 32px; border-top:1px solid #eaecf0; font-size:12px; line-height:18px; color:#54595d;">
+                <p style="margin:0;">Dynamic content sample: language blocks can be swapped by locale, donor segment, or campaign source.</p>
+              </td>
+            </tr>
+          </table>
+          <p style="margin:16px 0 0 0; font-size:12px; line-height:18px; color:#72777d;">Portfolio sample only. Not affiliated with or sent by the Wikimedia Foundation.</p>
+        </td>
+      </tr>
+    </table>
+  </center>
+</body>
+</html>

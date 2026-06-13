@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Donor Thank-you and Receipt</title>
+
+  <style>
+    @media only screen and (max-width: 620px) {
+      .container { width: 100% !important; }
+      .mobile-padding { padding-left: 20px !important; padding-right: 20px !important; }
+      .stack { display: block !important; width: 100% !important; }
+      .cta { display: block !important; width: 100% !important; box-sizing: border-box !important; }
+      .amount-button { display: block !important; width: 100% !important; margin-bottom: 8px !important; }
+      .headline { font-size: 26px !important; line-height: 32px !important; }
+    }
+  </style>
+
+</head>
+<body style="margin:0; padding:0; background:#f8f9fa; font-family:Arial, Helvetica, sans-serif; color:#202122;">
+  <!-- Hidden preheader for inbox preview text. -->
+  <div style="display:none; max-height:0; overflow:hidden; opacity:0; color:transparent; line-height:1px; font-size:1px;">
+    Thank you for your {{donation_amount}} donation, {{first_name}}.
+  </div>
+  <center style="width:100%; background:#f8f9fa;">
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+      <tr>
+        <td align="center" style="padding:24px 12px;">
+          <table role="presentation" class="container" width="600" cellspacing="0" cellpadding="0" border="0" style="width:600px; max-width:600px; background:#ffffff; border:1px solid #d8d8d8;">
+            <tr>
+              <td class="mobile-padding" style="padding:28px 32px 16px 32px;">
+                <p style="margin:0 0 8px 0; font-size:14px; color:#54595d;">Donation receipt</p>
+                <h1 class="headline" style="margin:0; font-size:30px; line-height:36px; color:#000000;">Thank you, {{first_name}}.</h1>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="mobile-padding" style="padding:0 32px 20px 32px;">
+                <p style="margin:0 0 16px 0; font-size:17px; line-height:26px;">
+                  Your {{donation_amount}} donation helps keep free knowledge available to people everywhere.
+                </p>
+                <p style="margin:0; font-size:17px; line-height:26px;">
+                  Please save this email for your records.
+                </p>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="mobile-padding" style="padding:4px 32px 26px 32px;">
+                <!-- Receipt fields are structured for clear scanning in email clients. -->
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="border:1px solid #eaecf0; border-collapse:collapse;">
+                  <tr>
+                    <td style="padding:14px 16px; border-bottom:1px solid #eaecf0; font-size:15px; color:#54595d;">Donation amount</td>
+                    <td align="right" style="padding:14px 16px; border-bottom:1px solid #eaecf0; font-size:15px;"><strong>{{donation_amount}}</strong></td>
+                  </tr>
+                  <tr>
+                    <td style="padding:14px 16px; border-bottom:1px solid #eaecf0; font-size:15px; color:#54595d;">Date</td>
+                    <td align="right" style="padding:14px 16px; border-bottom:1px solid #eaecf0; font-size:15px;">{{donation_date}}</td>
+                  </tr>
+                  <tr>
+                    <td style="padding:14px 16px; border-bottom:1px solid #eaecf0; font-size:15px; color:#54595d;">Payment method</td>
+                    <td align="right" style="padding:14px 16px; border-bottom:1px solid #eaecf0; font-size:15px;">{{payment_method}}</td>
+                  </tr>
+                  <tr>
+                    <td style="padding:14px 16px; font-size:15px; color:#54595d;">Receipt ID</td>
+                    <td align="right" style="padding:14px 16px; font-size:15px;">{{receipt_id}}</td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="mobile-padding" style="padding:0 32px 26px 32px;">
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="background:#f8f9fa;">
+                  <tr>
+                    <td style="padding:18px;">
+                      <p style="margin:0; font-size:15px; line-height:23px;">
+                        The Wikimedia Foundation is a United States 501(c)(3) tax-exempt organization. This sample receipt is for portfolio demonstration only.
+                      </p>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr>
+              <td align="center" class="mobile-padding" style="padding:0 32px 30px 32px;">
+                <a class="cta" href="https://example.org/manage-donation" style="display:inline-block; background:#36c; color:#ffffff; text-decoration:none; font-size:17px; font-weight:bold; padding:14px 24px; border-radius:3px;">Manage donation</a>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="mobile-padding" style="padding:20px 32px; border-top:1px solid #eaecf0; font-size:12px; line-height:18px; color:#54595d;">
+                <p style="margin:0 0 8px 0;">Questions? Contact donor support at <a href="mailto:support@example.org" style="color:#36c;">support@example.org</a>.</p>
+                <p style="margin:0;"><a href="https://example.org/preferences" style="color:#36c;">Manage email preferences</a></p>
+              </td>
+            </tr>
+          </table>
+          <p style="margin:16px 0 0 0; font-size:12px; line-height:18px; color:#72777d;">Portfolio sample only. Not affiliated with or sent by the Wikimedia Foundation.</p>
+        </td>
+      </tr>
+    </table>
+  </center>
+</body>
+</html>
