@@ -13,34 +13,43 @@
       line-height: 1.6;
     }
     .wrap {
-      max-width: 960px;
+      max-width: 1040px;
       margin: 0 auto;
-      padding: 40px 20px;
+      padding: 32px 20px;
     }
     header {
       background: #ffffff;
       border: 1px solid #d8d8d8;
-      padding: 32px;
+      padding: 30px;
       border-radius: 8px;
-      margin-bottom: 24px;
+      margin: 0 auto 20px;
+      max-width: 860px;
+      text-align: center;
     }
     h1 {
       margin: 0 0 12px;
-      font-size: 34px;
+      font-size: 32px;
       line-height: 1.15;
     }
     h2 {
       margin-top: 0;
+      font-size: 21px;
+      line-height: 1.25;
+    }
+    .intro {
+      max-width: 720px;
+      margin-left: auto;
+      margin-right: auto;
     }
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 18px;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
     }
     .card {
       background: #ffffff;
       border: 1px solid #d8d8d8;
-      padding: 24px;
+      padding: 22px;
       border-radius: 8px;
     }
     .tag {
@@ -74,6 +83,15 @@
       margin-top: 24px;
       font-size: 14px;
       color: #54595d;
+      text-align: center;
+    }
+    @media (max-width: 860px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+      header {
+        text-align: left;
+      }
     }
   </style>
 </head>
@@ -82,11 +100,11 @@
     <header>
       <p class="tag">Email Development Portfolio</p>
       <h1>Responsive Fundraising Email Templates</h1>
-      <p>
+      <p class="intro">
         A focused HTML email portfolio project with three table-based templates designed for nonprofit fundraising campaigns:
         a donation appeal, multilingual campaign update, and donor thank-you / receipt email.
       </p>
-      <p>
+      <p class="intro">
         Built with inline CSS, responsive breakpoints, CTA sections, personalization placeholders,
         accessible text hierarchy, and QA notes for email-client rendering.
       </p>
@@ -95,9 +113,9 @@
     <section class="grid">
       <article class="card">
         <p class="tag">Donation Appeal</p>
-        <h2>Wikipedia-style Donation Appeal</h2>
+        <h2>Nonprofit Donation Appeal</h2>
         <p>A donor-facing appeal with clear value message, amount buttons, and primary CTA.</p>
-        <a class="button" href="emails/wikipedia-donation-appeal.html">View template</a>
+        <a class="button" href="emails/nonprofit-donation-appeal.html">View template</a>
       </article>
 
       <article class="card">
@@ -123,7 +141,7 @@
         <li>Mobile media queries improve spacing, button width, and readability.</li>
         <li>Templates include placeholders such as <code>{{first_name}}</code> and <code>{{donation_amount}}</code>.</li>
         <li>QA checklist included in <a href="docs/qa-notes.md">docs/qa-notes.md</a>.</li>
-        <li>Screenshots can be added in <a href="screenshots/README.md">screenshots/</a>.</li>
+        <li>Screenshots can be added in <code>assets/screenshots/</code>.</li>
       </ul>
     </section>
 

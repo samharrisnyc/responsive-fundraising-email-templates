@@ -2,13 +2,15 @@
 
 An HTML email development portfolio project for nonprofit fundraising campaigns. The project includes three responsive, table-based email templates and a simple portfolio landing page that links directly to each template.
 
+These templates are intentionally simple because production HTML emails need broad email-client compatibility. The layouts prioritize reliable tables, inline CSS, readable content hierarchy, and responsive behavior over web-app style complexity.
+
 This is a portfolio sample only and is not affiliated with, endorsed by, or sent by the Wikimedia Foundation.
 
 ## Templates
 
 | Template | Purpose | Link |
 | --- | --- | --- |
-| Wikipedia-style Donation Appeal | Fundraising appeal with personalization, donation amount buttons, and a primary call to action. | [View HTML](emails/wikipedia-donation-appeal.html) |
+| Nonprofit Donation Appeal | Fundraising appeal with personalization, donation amount buttons, and a primary call to action. | [View HTML](emails/nonprofit-donation-appeal.html) |
 | Multilingual Fundraising Update | Campaign update with reusable localized content blocks and dynamic-content style placeholders. | [View HTML](emails/multilingual-fundraising-update.html) |
 | Donor Thank-you / Receipt | Transactional thank-you email with receipt details, donor support messaging, and clean hierarchy. | [View HTML](emails/donor-thank-you-receipt.html) |
 
@@ -23,9 +25,10 @@ Portfolio page: [index.html](index.html)
 ├── emails/
 │   ├── donor-thank-you-receipt.html
 │   ├── multilingual-fundraising-update.html
-│   └── wikipedia-donation-appeal.html
-├── screenshots/
-│   └── README.md
+│   └── nonprofit-donation-appeal.html
+├── assets/
+│   └── screenshots/
+│       └── .gitkeep
 ├── index.html
 └── README.md
 ```
@@ -39,26 +42,28 @@ Portfolio page: [index.html](index.html)
 - Clear CTA sections and tap-friendly buttons.
 - Personalization placeholders such as `{{first_name}}`, `{{donation_amount}}`, and `{{campaign_name}}`.
 - Accessible reading hierarchy, descriptive link text, and text-first content that still works when images are blocked.
+- Nonprofit fundraising context across appeal, update, and donor receipt examples.
+- QA checklist for portfolio review and production-style testing habits.
 - Footer disclaimers identifying the work as a portfolio sample.
 
 ## Screenshots
 
-Screenshots can be added to the [`screenshots/`](screenshots/) folder after rendering the templates in a browser or email testing tool.
+Screenshots can be added to the [`assets/screenshots/`](assets/screenshots/) folder after rendering the templates in a browser or email testing tool. A `.gitkeep` file is included so the folder appears in GitHub before screenshots are captured.
 
 Suggested screenshot filenames:
 
-- `screenshots/donation-appeal-desktop.png`
-- `screenshots/donation-appeal-mobile.png`
-- `screenshots/multilingual-update-desktop.png`
-- `screenshots/multilingual-update-mobile.png`
-- `screenshots/donor-receipt-desktop.png`
-- `screenshots/donor-receipt-mobile.png`
+- `assets/screenshots/nonprofit-donation-appeal-desktop.png`
+- `assets/screenshots/nonprofit-donation-appeal-mobile.png`
+- `assets/screenshots/multilingual-update-desktop.png`
+- `assets/screenshots/multilingual-update-mobile.png`
+- `assets/screenshots/donor-receipt-desktop.png`
+- `assets/screenshots/donor-receipt-mobile.png`
 
 When screenshots are available, add them here:
 
 ```md
-![Donation appeal desktop](screenshots/donation-appeal-desktop.png)
-![Donation appeal mobile](screenshots/donation-appeal-mobile.png)
+![Nonprofit donation appeal desktop](assets/screenshots/nonprofit-donation-appeal-desktop.png)
+![Nonprofit donation appeal mobile](assets/screenshots/nonprofit-donation-appeal-mobile.png)
 ```
 
 ## QA Checklist
@@ -73,6 +78,16 @@ Portfolio QA focuses on:
 - Personalization placeholder review.
 - Readability and accessibility pass.
 - Basic rendering checks for Gmail, Apple Mail, and Outlook-style constraints.
+
+## What I Would Test in Production
+
+- Gmail, Apple Mail, Outlook desktop, Outlook web, and common mobile mail clients.
+- Mobile widths around 320px, 375px, and 414px.
+- Dark mode color handling and contrast.
+- CTA links, preference links, unsubscribe links, and tracking parameters.
+- Image blocking behavior, even though these samples are text-first.
+- Personalization fallback values for merge fields.
+- Accessibility and readability, including heading order, link clarity, tap targets, and color contrast.
 
 ## How to Preview
 
