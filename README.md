@@ -4,14 +4,14 @@ An HTML email development portfolio project for nonprofit fundraising campaigns.
 
 These templates are intentionally simple because production HTML emails need broad email-client compatibility. The layouts prioritize reliable tables, inline CSS, readable content hierarchy, and responsive behavior over web-app style complexity.
 
-This is a portfolio sample only and is not affiliated with, endorsed by, or sent by the Wikimedia Foundation.
+Portfolio sample only. Not affiliated with or sent by the Wikimedia Foundation or any related organization.
 
 ## Templates
 
 | Template | Purpose | Link |
 | --- | --- | --- |
-| Nonprofit Donation Appeal | Fundraising appeal with personalization, donation amount buttons, and a primary call to action. | [View HTML](emails/nonprofit-donation-appeal.html) |
-| Multilingual Fundraising Update | Campaign update with reusable localized content blocks and dynamic-content style placeholders. | [View HTML](emails/multilingual-fundraising-update.html) |
+| Nonprofit Donation Appeal | Fundraising appeal with sample donor data, donation amount buttons, and a primary call to action. | [View HTML](emails/nonprofit-donation-appeal.html) |
+| Multilingual Fundraising Update | Campaign update with reusable localized content blocks and dynamic-content examples. | [View HTML](emails/multilingual-fundraising-update.html) |
 | Donor Thank-you / Receipt | Transactional thank-you email with receipt details, donor support messaging, and clean hierarchy. | [View HTML](emails/donor-thank-you-receipt.html) |
 
 Portfolio page: [index.html](index.html)
@@ -44,7 +44,7 @@ Portfolio page: [index.html](index.html)
 - ESP personalization planning for fields such as first name, donation amount, receipt details, campaign name, donor segment, and campaign goal.
 - Accessible reading hierarchy, descriptive link text, and text-first content that still works when images are blocked.
 - Nonprofit fundraising context across appeal, update, and donor receipt examples.
-- QA checklist for portfolio review and production-style testing habits.
+- QA notes for portfolio review and production-style testing habits.
 - Footer disclaimers identifying the work as a portfolio sample.
 
 ## Screenshots
@@ -80,7 +80,7 @@ Portfolio QA focuses on:
 - Desktop preview around a 600px email width.
 - Mobile preview around 320px to 390px wide.
 - Link and CTA review.
-- Personalization placeholder review.
+- Sample donor data and personalization mapping review.
 - Readability and accessibility pass.
 - Basic rendering checks for Gmail, Apple Mail, and Outlook-style constraints.
 

@@ -2,7 +2,7 @@
 
 ## Tested layout goals
 
-These templates were built to demonstrate email production habits used in fundraising and campaign work.
+These templates demonstrate email production habits used in nonprofit fundraising and campaign work.
 
 ## Checklist
 
@@ -10,9 +10,8 @@ These templates were built to demonstrate email production habits used in fundra
 - [ ] Mobile layout remains readable around 320px to 390px wide
 - [ ] CTA buttons are large enough to tap
 - [ ] Links have clear text
-- [ ] Images use descriptive alt text
 - [ ] Text remains readable if images are blocked
-- [ ] Personalization placeholders are easy to identify
+- [ ] Sample donor data maps clearly to ESP personalization fields
 - [ ] Donation/receipt information is structured clearly
 - [ ] Code uses table-based layout instead of normal web page layout
 - [ ] Inline CSS is used for core styles
