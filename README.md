@@ -40,7 +40,8 @@ Portfolio page: [index.html](index.html)
 - Mobile media queries for readable narrow-screen layouts.
 - Hidden preheader text in each template.
 - Clear CTA sections and tap-friendly buttons.
-- Personalization placeholders such as `{{first_name}}`, `{{donation_amount}}`, and `{{campaign_name}}`.
+- Realistic sample donor and campaign data for screenshot readability.
+- ESP personalization planning for fields such as first name, donation amount, receipt details, campaign name, donor segment, and campaign goal.
 - Accessible reading hierarchy, descriptive link text, and text-first content that still works when images are blocked.
 - Nonprofit fundraising context across appeal, update, and donor receipt examples.
 - QA checklist for portfolio review and production-style testing habits.
@@ -49,6 +50,10 @@ Portfolio page: [index.html](index.html)
 ## Screenshots
 
 Screenshots can be added to the [`assets/screenshots/`](assets/screenshots/) folder after rendering the templates in a browser or email testing tool. A `.gitkeep` file is included so the folder appears in GitHub before screenshots are captured.
+
+The email templates use realistic sample values in the visible content so screenshots are readable in a portfolio review. In production, those values would connect to ESP personalization and dynamic content variables, such as first name, donation amount, receipt ID, campaign name, donor segment, and campaign goal.
+
+This project still demonstrates personalization planning, donor receipt fields, and campaign segmentation; the sample values are included only to make previews and screenshots look polished.
 
 Suggested screenshot filenames:
 
@@ -99,4 +104,4 @@ Responsive HTML email portfolio project for nonprofit fundraising campaigns, inc
 
 ## Resume Project Bullet
 
-Built responsive HTML email templates using table-based layouts, inline CSS, mobile-friendly structure, CTA sections, and personalization placeholders; tested layouts across screen sizes with a focus on accessibility, clean code, and consistent rendering.
+Built responsive HTML email templates using table-based layouts, inline CSS, mobile-friendly structure, CTA sections, realistic sample donor data, and planned ESP personalization fields; tested layouts across screen sizes with a focus on accessibility, clean code, and consistent rendering.

@@ -20,7 +20,7 @@
 <body style="margin:0; padding:0; background:#f8f9fa; font-family:Arial, Helvetica, sans-serif; color:#202122;">
   <!-- Hidden preheader for inbox preview text. -->
   <div style="display:none; max-height:0; overflow:hidden; opacity:0; color:transparent; line-height:1px; font-size:1px;">
-    Thank you for your {{donation_amount}} donation, {{first_name}}.
+    Thank you for your $15.00 donation, Sam.
   </div>
   <center style="width:100%; background:#f8f9fa;">
     <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
@@ -30,14 +30,15 @@
             <tr>
               <td class="mobile-padding" style="padding:28px 32px 16px 32px;">
                 <p style="margin:0 0 8px 0; font-size:14px; color:#54595d;">Open Knowledge Fund donation receipt</p>
-                <h1 class="headline" style="margin:0; font-size:30px; line-height:36px; color:#000000;">Thank you, {{first_name}}.</h1>
+                <!-- Sample donor value. In production, this would map to an ESP personalization field. -->
+                <h1 class="headline" style="margin:0; font-size:30px; line-height:36px; color:#000000;">Thank you, Sam.</h1>
               </td>
             </tr>
 
             <tr>
               <td class="mobile-padding" style="padding:0 32px 20px 32px;">
                 <p style="margin:0 0 16px 0; font-size:17px; line-height:26px;">
-                  Your {{donation_amount}} donation helps keep free knowledge available to people everywhere.
+                  Your $15.00 donation helps keep free knowledge available to people everywhere.
                 </p>
                 <p style="margin:0; font-size:17px; line-height:26px;">
                   Please save this email for your records.
@@ -51,19 +52,20 @@
                 <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="border:1px solid #eaecf0; border-collapse:collapse;">
                   <tr>
                     <td style="padding:14px 16px; border-bottom:1px solid #eaecf0; font-size:15px; color:#54595d;">Donation amount</td>
-                    <td align="right" style="padding:14px 16px; border-bottom:1px solid #eaecf0; font-size:15px;"><strong>{{donation_amount}}</strong></td>
+                    <!-- Sample receipt values. In production, these would map to donor transaction fields. -->
+                    <td align="right" style="padding:14px 16px; border-bottom:1px solid #eaecf0; font-size:15px;"><strong>$15.00</strong></td>
                   </tr>
                   <tr>
                     <td style="padding:14px 16px; border-bottom:1px solid #eaecf0; font-size:15px; color:#54595d;">Date</td>
-                    <td align="right" style="padding:14px 16px; border-bottom:1px solid #eaecf0; font-size:15px;">{{donation_date}}</td>
+                    <td align="right" style="padding:14px 16px; border-bottom:1px solid #eaecf0; font-size:15px;">June 13, 2026</td>
                   </tr>
                   <tr>
                     <td style="padding:14px 16px; border-bottom:1px solid #eaecf0; font-size:15px; color:#54595d;">Payment method</td>
-                    <td align="right" style="padding:14px 16px; border-bottom:1px solid #eaecf0; font-size:15px;">{{payment_method}}</td>
+                    <td align="right" style="padding:14px 16px; border-bottom:1px solid #eaecf0; font-size:15px;">Visa ending in 4242</td>
                   </tr>
                   <tr>
                     <td style="padding:14px 16px; font-size:15px; color:#54595d;">Receipt ID</td>
-                    <td align="right" style="padding:14px 16px; font-size:15px;">{{receipt_id}}</td>
+                    <td align="right" style="padding:14px 16px; font-size:15px;">OKF-2026-1048</td>
                   </tr>
                 </table>
               </td>
