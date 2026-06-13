@@ -4,6 +4,8 @@ An HTML email development portfolio project for nonprofit fundraising campaigns.
 
 These templates are intentionally simple because production HTML emails need broad email-client compatibility. The layouts prioritize reliable tables, inline CSS, readable content hierarchy, and responsive behavior over web-app style complexity.
 
+CTA links route to a local demo action page so the portfolio remains self-contained.
+
 Portfolio sample only. Not affiliated with or sent by the Wikimedia Foundation or any related organization.
 
 ## Templates
@@ -29,6 +31,7 @@ Portfolio page: [index.html](index.html)
 ├── assets/
 │   └── screenshots/
 │       └── .gitkeep
+├── demo-action.html
 ├── index.html
 └── README.md
 ```
