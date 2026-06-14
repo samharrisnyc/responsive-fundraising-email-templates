@@ -30,7 +30,9 @@ Portfolio page: [index.html](index.html)
 │   └── nonprofit-donation-appeal.html
 ├── assets/
 │   └── screenshots/
-│       └── .gitkeep
+│       ├── homepage-desktop.png
+│       ├── homepage-mobile.png
+│       └── ...
 ├── demo-action.html
 ├── index.html
 └── README.md
@@ -52,31 +54,35 @@ Portfolio page: [index.html](index.html)
 
 ## Screenshots
 
-Screenshots can be added to the [`assets/screenshots/`](assets/screenshots/) folder after rendering the templates in a browser or email testing tool. A `.gitkeep` file is included so the folder appears in GitHub before screenshots are captured.
-
 The email templates use realistic sample values in the visible content so screenshots are readable in a portfolio review. In production, those values would connect to ESP personalization and dynamic content variables, such as first name, donation amount, receipt ID, campaign name, donor segment, and campaign goal.
 
 This project still demonstrates personalization planning, donor receipt fields, and campaign segmentation; the sample values are included only to make previews and screenshots look polished.
 
-Suggested screenshot filenames:
+### Homepage
 
-- `assets/screenshots/homepage-desktop.png`
-- `assets/screenshots/homepage-mobile.png`
-- `assets/screenshots/donation-email-desktop.png`
-- `assets/screenshots/donation-email-mobile.png`
-- `assets/screenshots/multilingual-email-desktop.png`
-- `assets/screenshots/multilingual-email-mobile.png`
-- `assets/screenshots/receipt-email-desktop.png`
-- `assets/screenshots/receipt-email-mobile.png`
-
-When screenshots are available, add them here:
-
-```md
 ![Homepage desktop](assets/screenshots/homepage-desktop.png)
+
+![Homepage mobile](assets/screenshots/homepage-mobile.png)
+
+### Nonprofit Donation Appeal
+
 ![Donation email desktop](assets/screenshots/donation-email-desktop.png)
+
+![Donation email mobile](assets/screenshots/donation-email-mobile.png)
+
+### Multilingual Fundraising Update
+
 ![Multilingual email desktop](assets/screenshots/multilingual-email-desktop.png)
+
+![Multilingual email mobile](assets/screenshots/multilingual-email-mobile.png)
+
+### Donor Thank-you / Receipt
+
 ![Receipt email desktop](assets/screenshots/receipt-email-desktop.png)
-```
+
+![Receipt email mobile](assets/screenshots/receipt-email-mobile.png)
+
+Demo action page screenshots are also included in `assets/screenshots/` as `demo-action-desktop.png` and `demo-action-mobile.png`.
 
 ## QA Checklist
 
